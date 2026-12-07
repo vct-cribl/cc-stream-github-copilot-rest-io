@@ -26,7 +26,7 @@ This is a **Cribl Stream** pack (scheduled REST collectors), not a Cribl Edge pa
 
 Events leave this pack tagged with a `datatype` metadata field; Cribl Stream maps datatypes to
 Splunk sourcetypes/indexes per the table below. Knowledge objects for the sourcetypes ship in
-[VisiCore_TA_AI_Observability](https://github.com/JacobPEvans/VisiCore_TA_AI_Observability) (v0.2.0+).
+the companion AI observability TA (private) (v0.2.0+).
 
 The datatype is driven by the `datatype` pack variable (default `github:copilot:usage`) and is
 shared by all three collectors.
